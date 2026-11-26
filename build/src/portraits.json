@@ -1,5 +1,5 @@
 {
- "at": "2026-11-08",
+ "at": "2026-11-26",
  "list": [
   {
    "ko": "네온 : 비전 아이",
@@ -609,6 +609,13 @@
    "corp": "ELYSION",
    "icon": "https://sg-tools-cdn.blablalink.com/lz-86/km-21/58b75af1692e868b117ffa876a0ece43.webp",
    "medium": "https://sg-tools-cdn.blablalink.com/ux-07/bz-21/f8b4f30c7d06db91d119c0b33f69f04c.webp"
+  },
+  {
+   "ko": "스카이",
+   "en": "Sky",
+   "corp": "ELYSION",
+   "icon": "https://sg-tools-cdn.blablalink.com/tv-03/in-96/cadc79068ffdd9f362e6c8d100130c18.webp",
+   "medium": "https://sg-tools-cdn.blablalink.com/ct-23/tx-50/279988bb2e3732aba12626a9e8f24767.webp"
   },
   {
    "ko": "소라",
