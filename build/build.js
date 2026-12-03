@@ -217,7 +217,11 @@ function buildRaids() {
   const solo = {
     source: ss.source,
     seasons: [
-      { season: 43, when: "2026-11-12 ~ 11-19", note: "끝남 · 44시즌 일정은 아직 공지 전", bosses: [{
+      { season: 44, when: "2026-12-10 ~ 12-17", note: "예정", bosses: [{
+        id: "s44", ko: (RANK && RANK.current && RANK.current.season === 44 && RANK.current.boss) || "44시즌 보스", en: "", element: "Iron", weak: "Wind", core: null,
+        tips: ["12월 10일 낮 12시에 열려요. 공지에 철갑 보스(약점 풍압)라고만 나와 있고 보스 이름은 아직 안 나왔어요.", "풍압 딜러 위주로 준비하세요. 약점이 같은 풍압이었던 38시즌(애니힐리오) 기록을 참고하면 좋아요. 상위권 덱은 시즌이 열리면 채워져요.", "코어 유무가 공개되면 아래 버튼으로 바꿔 주세요."], teams: [],
+      }] },
+      { season: 43, when: "2026-11-12 ~ 11-19", note: "끝남", bosses: [{
         id: "s43", ko: (RANK && RANK.current && RANK.current.season === 43 && RANK.current.boss) || "43시즌 보스", en: "", element: "Wind", weak: "Fire", core: null,
         tips: ["50장 보스가 다시 나와요. 풍압 보스라 작열 딜러 위주로 준비하세요.", "석상 → 촉수 2단계로 진행돼요. 기관총·저격총 니케가 편하다는 평이 많아요.", "시즌이 끝나서 아래 상위권 덱은 43시즌 최종 기록이에요.", "코어 유무가 공개되면 아래 버튼으로 바꿔 주세요."], teams: [],
       }] },
