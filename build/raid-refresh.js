@@ -28,7 +28,8 @@ try {
   run("git", "add", "-A");
   run("git", "commit", "-q", "-m", `${note}\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`);
   if (push) run("git", "push", "-q", "origin", "HEAD:main");
-  done("DONE", note + (push ? " · 사이트에 올림" : " · 커밋만 함") + (warn.length ? `\n이름 연결 안 됨: ${warn.join(" / ")}` : ""));
+  const drive = /^drive copy: ok/m.test(b) ? " · 구글 드라이브(jeeu11200)에도 올림" : /^drive copy: failed/m.test(b) ? " · 구글 드라이브 복사 실패" : "";
+  done("DONE", note + (push ? " · 사이트에 올림" : " · 커밋만 함") + drive + (warn.length ? `\n이름 연결 안 됨: ${warn.join(" / ")}` : ""));
 } catch (e) {
   done("ERROR", String(e.stderr || e.message).trim());
   process.exitCode = 1;
