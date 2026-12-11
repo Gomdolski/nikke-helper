@@ -1,5 +1,5 @@
 {
- "at": "2026-11-26",
+ "at": "2026-12-11",
  "list": [
   {
    "ko": "네온 : 비전 아이",
@@ -357,6 +357,13 @@
    "corp": "ELYSION",
    "icon": "https://sg-tools-cdn.blablalink.com/am-53/jy-95/1f5c00eb307f6f57ce252d5905a20b22.webp",
    "medium": "https://sg-tools-cdn.blablalink.com/xr-66/bl-95/f6b8125300f3eceaec15efc6f38a5c5f.webp"
+  },
+  {
+   "ko": "키리 : 블라인드 루돌프",
+   "en": "Quiry: Blind Rudolph",
+   "corp": "ELYSION",
+   "icon": "https://sg-tools-cdn.blablalink.com/ov-57/zv-01/12c1e8583646afa58aa461d3eeef4b02.webp",
+   "medium": "https://sg-tools-cdn.blablalink.com/xt-77/ri-01/e68c8f00a77fb693f679a5be425010f4.webp"
   },
   {
    "ko": "D",
@@ -1029,6 +1036,13 @@
    "corp": "TETRA",
    "icon": "https://sg-tools-cdn.blablalink.com/xp-12/uf-71/a7ee606492bb922a060c2c336bd43872.webp",
    "medium": "https://sg-tools-cdn.blablalink.com/gn-32/ls-71/3d82aab03543347d0a1a5130f93bf5b7.webp"
+  },
+  {
+   "ko": "브래디 : 산타 슈톨렌",
+   "en": "Bready: Santa Stollen",
+   "corp": "TETRA",
+   "icon": "https://sg-tools-cdn.blablalink.com/oo-47/fp-45/3b11379893b3353f749778e76058184c.webp",
+   "medium": "https://sg-tools-cdn.blablalink.com/uw-36/bp-76/46b19e9bc22fb53e74e6530638653e89.webp"
   },
   {
    "ko": "베이",

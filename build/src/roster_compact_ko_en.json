@@ -1,7 +1,7 @@
 {
  "source": "https://nikke-api.pages.dev/api/nikkes (+/api/nikkes/:id?fields=details.squad.name)",
  "fetched": "2026-11-05T10:04:25.697Z",
- "count": 207,
+ "count": 209,
  "characters": [
   {
    "id": 101801,
@@ -2900,6 +2900,34 @@
    "squad_ko": "오버 더 호라이즌",
    "squad_en": "Over the Horizon",
    "icon": ""
+  },
+  {
+   "id": 203401,
+   "ko": "키리 : 블라인드 루돌프",
+   "en": "Quiry: Blind Rudolph",
+   "rarity": "SSR",
+   "corporation": "ELYSION",
+   "burst": "III",
+   "weapon": "MG",
+   "class": "Attacker",
+   "element": "Wind",
+   "squad_ko": "A.C.P.U.",
+   "squad_en": "A.C.P.U.",
+   "icon": "https://sg-tools-cdn.blablalink.com/ov-57/zv-01/12c1e8583646afa58aa461d3eeef4b02.webp"
+  },
+  {
+   "id": 352201,
+   "ko": "브래디 : 산타 슈톨렌",
+   "en": "Bready: Santa Stollen",
+   "rarity": "SSR",
+   "corporation": "TETRA",
+   "burst": "II",
+   "weapon": "SR",
+   "class": "Attacker",
+   "element": "Wind",
+   "squad_ko": "쿠킹오일",
+   "squad_en": "Cooking Oil",
+   "icon": "https://sg-tools-cdn.blablalink.com/oo-47/fp-45/3b11379893b3353f749778e76058184c.webp"
   }
  ]
 }

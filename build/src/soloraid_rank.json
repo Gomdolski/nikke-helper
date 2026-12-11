@@ -1,14 +1,14 @@
 {
- "at": "2026-11-27",
+ "at": "2026-12-11",
  "source": "https://letsdoro.com/soloraid",
  "server": "KR",
  "current": {
-  "season": 43,
-  "boss": "승리의 여신",
-  "weak": "Fire",
-  "start": "2026-11-12",
-  "end": "2026-11-19",
-  "dataSeason": 43
+  "season": 44,
+  "boss": "노스텔지어",
+  "weak": "Wind",
+  "start": "2026-12-10",
+  "end": "2026-12-17",
+  "dataSeason": 38
  },
  "seasons": {
   "34": {
