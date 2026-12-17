@@ -326,7 +326,7 @@ function buildSoloRank() {
 const out = {
   names: NAMES,
   built: new Date().toISOString().slice(0, 10),
-  src: { prydwen: "2026-10-31", ko: "nikke-api (2026-11-05)" },
+  src: { prydwen: "2026-12-14", ko: "nikke-api (2026-11-05)" },
   chars,
   teams: pry.teams, // [name, "B"|"R", [slugs]]
   raids: buildRaids(),
