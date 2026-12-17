@@ -217,9 +217,9 @@ function buildRaids() {
   const solo = {
     source: ss.source,
     seasons: [
-      { season: 44, when: "2026-12-10 ~ 12-17", note: "진행 중", bosses: [{
+      { season: 44, when: "2026-12-10 ~ 12-17", note: "끝남", bosses: [{
         id: "s44", ko: (RANK && RANK.current && RANK.current.season === 44 && RANK.current.boss) || "44시즌 보스", en: "", element: "Iron", weak: "Wind", core: null,
-        tips: ["12월 10일 낮 12시에 열렸고 17일까지예요. 철갑 보스라 약점은 풍압이에요.", "풍압 딜러 위주로 준비하세요. 이번 시즌 상위권 기록이 모이기 전까지는 약점이 같았던 38시즌(애니힐리오) 덱을 보여줘요.", "코어 유무가 공개되면 아래 버튼으로 바꿔 주세요."], teams: [],
+        tips: ["철갑 보스라 약점은 풍압이에요.", "한국 서버 상위 50명이 모두 키리 : 블라인드 루돌프를 썼고, 브래디 : 산타 슈톨렌도 49명이 썼어요.", "시즌이 끝나서 아래 상위권 덱은 44시즌 최종 기록이에요.", "코어 유무가 공개되면 아래 버튼으로 바꿔 주세요."], teams: [],
       }] },
       { season: 43, when: "2026-11-12 ~ 11-19", note: "끝남", bosses: [{
         id: "s43", ko: (RANK && RANK.seasons && RANK.seasons[43] && RANK.seasons[43].boss) || "43시즌 보스", en: "", element: "Wind", weak: "Fire", core: null,

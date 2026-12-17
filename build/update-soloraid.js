@@ -59,7 +59,10 @@ function summarize(j, meta) {
     const before = sv === SERVER ? prev && prev.seasons : prev && prev.others && prev.others[sv] && prev.others[sv].seasons;
     for (const s of list) {
       const meta = { boss: s.bossName, weak: EL[s.bossWeakElement] || null, start: s.startDate, end: s.endDate };
-      const j = await get(`${API}/seasons/${s.id}/ranking?server=${sv}`);
+      let j;
+      // some old seasons are listed but have no ranking page (404): keep what we saved before and go on
+      try { j = await get(`${API}/seasons/${s.id}/ranking?server=${sv}`); }
+      catch (e) { if (s === list[0] || !/ 404$/.test(e.message)) throw e; if (before && before[s.seasonNumber]) into[s.seasonNumber] = before[s.seasonNumber]; await sleep(800); continue; }
       await sleep(800); // be gentle: one request at a time
       const hasData = !j.fallbackSeason && j.seasonId === s.id && Array.isArray(j.rankings) && j.rankings.length > 0;
       if (sv === SERVER && !out.current) out.current = { season: s.seasonNumber, ...meta, dataSeason: hasData ? s.seasonNumber : j.fallbackSeason ? j.fallbackSeason.seasonNumber : (prev && prev.current && prev.current.season === s.seasonNumber && prev.current.dataSeason) || s.seasonNumber };
