@@ -367,14 +367,23 @@ fs.writeFileSync(path.join(ROOT, "index.html"), site + page + "</body></html>");
 fs.writeFileSync(path.join(ROOT, "version.json"), JSON.stringify({ v: APP_V, nv: NOTICE_V, built: out.built, note: NOTE }, null, 2) + "\n");
 console.log("index.html + version.json written, version", APP_V);
 
-// Mac mini only: also drop the standalone page into the user's Google Drive (account jeeu11200,
-// 내 드라이브/Private Files/니케 도우미). Skipped quietly where that Drive folder doesn't exist (e.g. Windows).
-const DRIVE = path.join(require("os").homedir(), "Library/CloudStorage/GoogleDrive-jeeu11200@gmail.com/내 드라이브/Private Files");
-if (fs.existsSync(DRIVE)) {
-  try {
+// Mac mini only: also drop the standalone page into the user's Google Drive
+// (내 드라이브/Private Files/니케 도우미). Skipped quietly where that Drive folder doesn't exist (e.g. Windows).
+// The account's folder name contains the user's address and this repo is public, so look the folder up
+// instead of writing it here. With several accounts, the one that already has the copy wins.
+function findDrive(name) {
+  const cloud = path.join(require("os").homedir(), "Library/CloudStorage");
+  if (!fs.existsSync(cloud)) return null;
+  const found = fs.readdirSync(cloud).filter((n) => n.startsWith("GoogleDrive-"))
+    .map((n) => path.join(cloud, n, "내 드라이브/Private Files")).filter((p) => fs.existsSync(p));
+  return found.find((p) => fs.existsSync(path.join(p, name))) || found[0] || null;
+}
+try {
+  const DRIVE = findDrive("니케 도우미");
+  if (DRIVE) {
     const dir = path.join(DRIVE, "니케 도우미");
     fs.mkdirSync(dir, { recursive: true });
     fs.copyFileSync(path.join(ROOT, "index.html"), path.join(dir, "니케-도우미.html"));
     console.log("drive copy: ok");
-  } catch (e) { console.log("drive copy: failed " + e.message); }
-}
+  }
+} catch (e) { console.log("drive copy: failed " + e.message); }
