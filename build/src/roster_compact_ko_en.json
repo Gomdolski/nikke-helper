@@ -2928,6 +2928,20 @@
    "squad_ko": "쿠킹오일",
    "squad_en": "Cooking Oil",
    "icon": "https://sg-tools-cdn.blablalink.com/oo-47/fp-45/3b11379893b3353f749778e76058184c.webp"
+  },
+  {
+   "id": null,
+   "ko": "도로시 : 갓데스",
+   "en": "Dorothy: Goddess",
+   "rarity": "SSR",
+   "corporation": "PILGRIM",
+   "burst": "II",
+   "weapon": "SMG",
+   "class": "Supporter",
+   "element": "Water",
+   "squad_ko": "갓데스",
+   "squad_en": "Goddess",
+   "icon": ""
   }
  ]
 }
